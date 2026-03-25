@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Comfort",
+    "engine_w": 1.1,
+    "load_w": 0.9,
+    "road_w": 0.45,
+    "feel_gain": 0.5,
+    "ffb_strength": 0.42
+  },
+  {
+    "name": "Daily",
+    "engine_w": 2.0,
+    "load_w": 1.8684834123222749,
+    "road_w": 1.8684834123222749,
+    "feel_gain": 1.0,
+    "ffb_strength": 0.5137440758293839,
+    "engine_roughness": 0.0,
+    "road_grit": 0.0,
+    "impact_gain": 1.0,
+    "quiet_gate": 0.02
+  },
+  {
+    "name": "Engine Focus",
+    "engine_w": 1.45,
+    "load_w": 1.2,
+    "road_w": 0.45,
+    "feel_gain": 0.7,
+    "ffb_strength": 0.821
+  },
+  {
+    "name": "Road Texture",
+    "engine_w": 2.0,
+    "load_w": 2.0,
+    "road_w": 2.0,
+    "feel_gain": 1.0,
+    "ffb_strength": 0.17677725118483412
+  }
+]
